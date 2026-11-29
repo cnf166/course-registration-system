@@ -1,4 +1,4 @@
-# Hệ Thống Đăng Ký Học Phần (Course Registration System)
+# Hệ Thống Đăng Ký Học Phần (Course Registration System) - Archived. 
 
 ## Mục lục
 
